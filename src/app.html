@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Finder</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body
+    class="bg-[#1a1a1a] text-[#f3f4f6] flex items-center justify-center min-h-dvh font-serif px-4 py-8"
+  >
+    <div class="app-container w-full max-w-[800px]">
+      <header class="text-center mb-7">
+        <h1 class="text-[#a78bfa] text-4xl mb-2.5">
+          <i class="fab fa-github"></i>GitHub User Finder
+        </h1>
+        <p class="text-[#9ca3af]">
+          Search for any GitHub users to see their profiles and repositories.
+        </p>
+      </header>
+
+      <div class="search-container flex gap-2.5 mb-7">
+        <input
+          type="text"
+          id="search"
+          placeholder="Enter a GitHub username..."
+          autocomplete="off"
+          class="flex-1 px-4 py-3 bg-[#252525] text-[#f3f4f6] rounded-lg border-none outline-none"
+        />
+        <button
+          id="search-btn"
+          class="bg-[#a78bfa] text-[#000] px-7 rounded-lg font-bold cursor-pointer transition-colors duration-300 hover:bg-[#8b5cf6]"
+        >
+          Search
+        </button>
+      </div>
+
+      <div
+        id="profile-container"
+        class="bg-[#252525] rounded-lg p-6 shadow-md mb-5"
+      >
+        <div class="profile-header flex items-start gap-6 mb-6">
+          <img
+            src=""
+            alt="Profile Avator"
+            id="avator"
+            class="h-[90px] w-[90px] rounded-full object-cover border-3 border-[#a78bfa]"
+          />
+          <div class="profile-info flex-1">
+            <h2 id="name" class="text-2xl mb-1 font-bold">Minhaj</h2>
+            <p id="username" class="text-[#a78bfa] mb-2">@minhajCode</p>
+            <p id="bio" class="text-[#9ca3af] mb-4">
+              Heheheheheeh I'm Prooo Dev..
+            </p>
+            <div class="location-date-details flex gap-5 mb-5 text-[#9ca3af]">
+              <p>
+                <i class="fas fa-map-marker-alt text-[#a78bfa]"></i>
+                <span id="location">Not Specified</span>
+              </p>
+              <p>
+                <i class="far fa-calendar-alt text-[#a78bfa]"></i>
+                Joined
+                <span id="joined-date">Sep 10, 2025</span>
+              </p>
+            </div>
+
+            <a
+              id="profile-link"
+              target="_blank"
+              class="bg-[#a78bfa] px-4 py-3 rounded-2xl text-sm text-[#000] cursor-pointer font-bold transition-colors duration-300 hover:bg-[#8b5cf6]"
+              >View Profile</a
+            >
+          </div>
+        </div>
+
+        <div class="stats flex gap-5 justify-between">
+          <div class="stat">
+            <i class="fas fa-users"></i>
+            <span id="followers">followers</span>
+          </div>
+          <div class="stat">
+            <i class="fas fa-user-friends"></i>
+            <span id="following">Following</span>
+          </div>
+          <div class="stat">
+            <i class="fas fa-code-branch"></i>
+            <span id="repos">Repositories</span>
+          </div>
+        </div>
+
+        <div
+          class="additional-info grid mt-6 p-5 grid-cols-[repeat(auto-fill,minmax(200px,1fr))] gap-5 border-t-1 border-[#ffffff0d]"
+        >
+          <div class="info-item" id="company-container">
+            <i class="fas fa-building"></i>
+            <span id="company">Not Specified</span>
+          </div>
+          <div class="info-item" id="blog-container">
+            <i class="fas fa-link"></i>
+            <a id="blog" target="_blank">No Website</a>
+          </div>
+          <div class="info-item" id="Twitter-container">
+            <i class="fab fa-twitter"></i>
+            <a id="twitter" target="_blank">No Twitter</a>
+          </div>
+        </div>
+
+        <div class="repos-section mt-7">
+          <h3
+            class="text-xl mb-5 pb-4 border-b-1 border-[#ffffff0d] text-[#f3f4f6]"
+          >
+            Latest Repositories
+          </h3>
+
+          <div
+            class="repos-container hidden grid grid-cols-[repeat(auto-fill, minmax(300px, 1fr))] gap-3.5"
+            id="repos-container"
+          >
+            <div class="loading-repos">Loading Repositories</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="error-container" class="hidden">
+        <p>No user found. Please try another username.</p>
+      </div>
+    </div>
+  </body>
+</html>

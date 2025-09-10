@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer components {
+  .stat {
+    @apply bg-[#474b53ff] rounded-md text-center p-3 flex-1 mb-5 cursor-pointer transition-transform duration-200  hover:-translate-y-0.5;
+  }
+
+  .stat i {
+    @apply text-[#a78bfa] mr-1;
+  }
+
+  .info-item {
+    @apply flex gap-2.5 items-center text-[#9ca3af] cursor-pointer;
+  }
+
+  .info-item i {
+    @apply text-[#a78bfa];
+  }
+
+  .info-item a {
+    @apply hover:text-[#a78bfa];
+  }
+
+  .repo-card {
+    @apply bg-[#ffffff08] p-4 rounded-lg border-1 border-[#ffffff0d] transition-all duration-200 hover:bg-[#ffffff0d] hover:-translate-y-1;
+  }
+
+  .repo-name {
+    @apply font-bold;
+  }
+}
