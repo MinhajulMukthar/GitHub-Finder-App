@@ -25,6 +25,7 @@
     @apply bg-[#ffffff08] p-4 rounded-lg border-1 border-[#ffffff0d] transition-all duration-200 hover:bg-[#ffffff0d] hover:-translate-y-1;
   }
 
+  /* Will be styling after creating and fetching Data from API */
   .repo-name {
     @apply font-bold;
   }
