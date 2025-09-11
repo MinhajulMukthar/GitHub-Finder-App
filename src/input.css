@@ -10,7 +10,7 @@
   }
 
   .info-item {
-    @apply flex gap-2.5 items-center text-[#9ca3af] cursor-pointer;
+    @apply flex gap-2 items-center text-[#9ca3af] cursor-pointer;
   }
 
   .info-item i {
@@ -27,6 +27,12 @@
 
   /* Will be styling after creating and fetching Data from API */
   .repo-name {
-    @apply font-bold;
+    @apply font-bold mb-2;
+  }
+
+  .repo-description {
+  }
+
+  .repo-meta {
   }
 }
